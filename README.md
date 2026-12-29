@@ -1,16 +1,30 @@
-## Hi there 👋
+# Bishal
 
-<!--
-**npgamesbazar-sudo/npgamesbazar-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build systems software and contribute to open source.
 
-Here are some ideas to get you started:
+## What I am building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Noema OS](https://github.com/npgamesbazar-sudo/neoma-os)** - an AI-native operating system built from scratch. Intention-native and capability-secured: objects instead of files and folders, cells instead of ambient-authority processes, deterministic routing through capability gates, and local open-source models running in ring-3 cells. It boots in QEMU and in the browser, with a desktop, an AI browser, native text-to-speech, and a robot cell with approval-gated motion.
+
+Live demo: https://npgamesbazar-sudo.github.io/neoma-os/
+
+## Open source contributions
+
+Merged pull requests in:
+
+- [SafeAI](https://github.com/IkarusAILabs/SafeAI) - static analysis and attack-surface scanning for AI agents
+- [NVIDIA cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) - pulse-level quantum control for CUDA-Q
+- [rocketmq-rust](https://github.com/mxsm/rocketmq-rust) - Apache RocketMQ in Rust
+
+More contributions in review across Nextcloud, Uno Platform, Graphistry, DagsHub, Kilo Code and others.
+
+## Interests
+
+- Operating systems and systems programming (C, Rust)
+- AI safety tooling and agent permission boundaries
+- Local, open-source AI models
+- Security research
+
+## Principles
+
+Real tested implementation over mockups. AI and automation get explicit permission boundaries, audit logs, and user approval for sensitive operations.
