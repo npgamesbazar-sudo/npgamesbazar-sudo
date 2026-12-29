@@ -28,3 +28,9 @@ More contributions in review across Nextcloud, Uno Platform, Graphistry, DagsHub
 ## Principles
 
 Real tested implementation over mockups. AI and automation get explicit permission boundaries, audit logs, and user approval for sensitive operations.
+
+## Current focus
+
+- Shipping Noema OS v1.9 with a redesigned, professional desktop UI
+- Contributing fixes upstream across AI tooling, quantum software and messaging systems
+- Security research and bug bounty work
