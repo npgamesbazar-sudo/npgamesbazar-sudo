@@ -34,3 +34,8 @@ Real tested implementation over mockups. AI and automation get explicit permissi
 - Shipping Noema OS v1.9 with a redesigned, professional desktop UI
 - Contributing fixes upstream across AI tooling, quantum software and messaging systems
 - Security research and bug bounty work
+
+## Projects
+
+- [mcp-config-audit](https://github.com/npgamesbazar-sudo/mcp-config-audit) - zero-dependency CLI and browser demo that audits MCP client configs for shell execution, broad filesystem access, plaintext secrets and other risky settings. [Live demo](https://npgamesbazar-sudo.github.io/mcp-config-audit/)
+- [gh-achievement-tracker](https://github.com/npgamesbazar-sudo/gh-achievement-tracker) - reports progress toward GitHub profile achievements using the public GitHub API.
