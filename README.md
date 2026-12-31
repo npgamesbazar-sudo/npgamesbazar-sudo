@@ -41,9 +41,19 @@
   <img src="./assets/focus.svg" width="100%" alt="Focus: AI agent permissions, capability security, MCP security, developer tools, and open source" />
 </p>
 
-## Open source
+## Open source contributions
 
-90 merged pull requests as of 31 December 2026.
+<p align="center">
+  <img src="./assets/contributions.svg" width="100%" alt="As of 31 December 2026: 90 merged pull requests, 99 open pull requests, and 38 to silver Pull Shark at 128. Contribution areas include SafeAI, Uno Platform, Prebid, Kilo, GoFr, AsyncAPI, and CNCF projects." />
+</p>
+
+Recent merges on 31 December 2026:
+
+- [Prebid salesagent #3045](https://github.com/prebid/salesagent/pull/3045) - Validate seller agent URLs with SSRF protections
+- [Prebid salesagent #3044](https://github.com/prebid/salesagent/pull/3044) - Sanitize exception messages in tool responses
+- [Uno Platform #28152](https://github.com/unoplatform/uno/pull/28152) - fix XAML markup extension parsing for nested generics
+
+Contribution areas: SafeAI, Uno Platform, Prebid, Kilo, GoFr, AsyncAPI, and CNCF projects.
 
 ## Contact
 
