@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Bishal Baniya - Building Noema OS and safer AI agent tools" />
+  <img src="./assets/banner.svg" width="100%" alt="Bishal - Building Noema OS and safer AI agent tools" />
 </p>
 
 <p align="center">
