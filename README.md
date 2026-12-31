@@ -20,7 +20,7 @@ Bishal is a developer from Nepal building Noema OS, an AI-native operating syste
 
 ## Featured projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%"><a href="https://github.com/npgamesbazar-sudo/neoma-os"><img src="./assets/card-noema-os.svg" width="100%" alt="Noema OS - an AI-native operating system built around capability security and approval gates" /></a></td>
     <td width="50%"><a href="https://github.com/npgamesbazar-sudo/mcp-permission-checker"><img src="./assets/card-mcp-permission-checker.svg" width="100%" alt="MCP Permission Checker - paste an MCP config and see what an AI agent can actually do" /></a></td>
@@ -55,46 +55,46 @@ Contribution areas: SafeAI, Uno Platform, Prebid, Kilo, GoFr, AsyncAPI, and CNCF
 
 All 32 external organizations and projects from merged and open pull requests:
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="12.5%"><a href="https://github.com/IkarusAILabs"><img src="https://github.com/IkarusAILabs.png?size=64" width="44" height="44" alt="SafeAI" /><br /><sub>SafeAI</sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/unoplatform"><img src="https://github.com/unoplatform.png?size=64" width="44" height="44" alt="Uno Platform" /><br /><sub>Uno Platform</sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/prebid"><img src="https://github.com/prebid.png?size=64" width="44" height="44" alt="Prebid" /><br /><sub>Prebid</sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/Kilo-Org"><img src="https://github.com/Kilo-Org.png?size=64" width="44" height="44" alt="Kilo" /><br /><sub>Kilo</sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/gofr-dev"><img src="https://github.com/gofr-dev.png?size=64" width="44" height="44" alt="GoFr" /><br /><sub>GoFr</sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/NVIDIA"><img src="https://github.com/NVIDIA.png?size=64" width="44" height="44" alt="NVIDIA" /><br /><sub>NVIDIA</sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/tokio-rs"><img src="https://github.com/tokio-rs.png?size=64" width="44" height="44" alt="Tokio" /><br /><sub>Tokio</sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/grafana"><img src="https://github.com/grafana.png?size=64" width="44" height="44" alt="Grafana" /><br /><sub>Grafana</sub></a></td>
+<td align="center" width="12.5%"><a href="https://github.com/IkarusAILabs"><img src="https://github.com/IkarusAILabs.png?size=128" width="72" alt="SafeAI" /><br />SafeAI</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/unoplatform"><img src="https://github.com/unoplatform.png?size=128" width="72" alt="Uno Platform" /><br />Uno Platform</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/prebid"><img src="https://github.com/prebid.png?size=128" width="72" alt="Prebid" /><br />Prebid</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/Kilo-Org"><img src="https://github.com/Kilo-Org.png?size=128" width="72" alt="Kilo" /><br />Kilo</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/gofr-dev"><img src="https://github.com/gofr-dev.png?size=128" width="72" alt="GoFr" /><br />GoFr</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/NVIDIA"><img src="https://github.com/NVIDIA.png?size=128" width="72" alt="NVIDIA" /><br />NVIDIA</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/tokio-rs"><img src="https://github.com/tokio-rs.png?size=128" width="72" alt="Tokio" /><br />Tokio</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/grafana"><img src="https://github.com/grafana.png?size=128" width="72" alt="Grafana" /><br />Grafana</a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/alpinejs"><img src="https://github.com/alpinejs.png?size=64" width="44" height="44" alt="Alpine.js" /><br /><sub>Alpine.js</sub></a></td>
-<td align="center"><a href="https://github.com/axios"><img src="https://github.com/axios.png?size=64" width="44" height="44" alt="Axios" /><br /><sub>Axios</sub></a></td>
-<td align="center"><a href="https://github.com/DagsHub"><img src="https://github.com/DagsHub.png?size=64" width="44" height="44" alt="DagsHub" /><br /><sub>DagsHub</sub></a></td>
-<td align="center"><a href="https://github.com/datazip-inc"><img src="https://github.com/datazip-inc.png?size=64" width="44" height="44" alt="Datazip" /><br /><sub>Datazip</sub></a></td>
-<td align="center"><a href="https://github.com/fluid-cloudnative"><img src="https://github.com/fluid-cloudnative.png?size=64" width="44" height="44" alt="Fluid" /><br /><sub>Fluid</sub></a></td>
-<td align="center"><a href="https://github.com/fluxcd"><img src="https://github.com/fluxcd.png?size=64" width="44" height="44" alt="Flux" /><br /><sub>Flux</sub></a></td>
-<td align="center"><a href="https://github.com/FurlPay"><img src="https://github.com/FurlPay.png?size=64" width="44" height="44" alt="FurlPay" /><br /><sub>FurlPay</sub></a></td>
-<td align="center"><a href="https://github.com/graphistry"><img src="https://github.com/graphistry.png?size=64" width="44" height="44" alt="Graphistry" /><br /><sub>Graphistry</sub></a></td>
+<td align="center" width="12.5%"><a href="https://github.com/alpinejs"><img src="https://github.com/alpinejs.png?size=128" width="72" alt="Alpine.js" /><br />Alpine.js</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/axios"><img src="https://github.com/axios.png?size=128" width="72" alt="Axios" /><br />Axios</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/DagsHub"><img src="https://github.com/DagsHub.png?size=128" width="72" alt="DagsHub" /><br />DagsHub</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/datazip-inc"><img src="https://github.com/datazip-inc.png?size=128" width="72" alt="Datazip" /><br />Datazip</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/fluid-cloudnative"><img src="https://github.com/fluid-cloudnative.png?size=128" width="72" alt="Fluid" /><br />Fluid</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/fluxcd"><img src="https://github.com/fluxcd.png?size=128" width="72" alt="Flux" /><br />Flux</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/FurlPay"><img src="https://github.com/FurlPay.png?size=128" width="72" alt="FurlPay" /><br />FurlPay</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/graphistry"><img src="https://github.com/graphistry.png?size=128" width="72" alt="Graphistry" /><br />Graphistry</a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/graphql-hive"><img src="https://github.com/graphql-hive.png?size=64" width="44" height="44" alt="GraphQL Hive" /><br /><sub>GraphQL Hive</sub></a></td>
-<td align="center"><a href="https://github.com/JoasASantos"><img src="https://github.com/JoasASantos.png?size=64" width="44" height="44" alt="JoasASantos" /><br /><sub>JoasASantos</sub></a></td>
-<td align="center"><a href="https://github.com/keystonejs"><img src="https://github.com/keystonejs.png?size=64" width="44" height="44" alt="Keystone" /><br /><sub>Keystone</sub></a></td>
-<td align="center"><a href="https://github.com/Kong"><img src="https://github.com/Kong.png?size=64" width="44" height="44" alt="Kong" /><br /><sub>Kong</sub></a></td>
-<td align="center"><a href="https://github.com/mxsm"><img src="https://github.com/mxsm.png?size=64" width="44" height="44" alt="mxsm" /><br /><sub>mxsm</sub></a></td>
-<td align="center"><a href="https://github.com/nats-io"><img src="https://github.com/nats-io.png?size=64" width="44" height="44" alt="NATS" /><br /><sub>NATS</sub></a></td>
-<td align="center"><a href="https://github.com/nextcloud"><img src="https://github.com/nextcloud.png?size=64" width="44" height="44" alt="Nextcloud" /><br /><sub>Nextcloud</sub></a></td>
-<td align="center"><a href="https://github.com/open-feature"><img src="https://github.com/open-feature.png?size=64" width="44" height="44" alt="OpenFeature" /><br /><sub>OpenFeature</sub></a></td>
+<td align="center" width="12.5%"><a href="https://github.com/graphql-hive"><img src="https://github.com/graphql-hive.png?size=128" width="72" alt="GraphQL Hive" /><br />GraphQL Hive</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/JoasASantos"><img src="https://github.com/JoasASantos.png?size=128" width="72" alt="JoasASantos" /><br />JoasASantos</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/keystonejs"><img src="https://github.com/keystonejs.png?size=128" width="72" alt="Keystone" /><br />Keystone</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/Kong"><img src="https://github.com/Kong.png?size=128" width="72" alt="Kong" /><br />Kong</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/mxsm"><img src="https://github.com/mxsm.png?size=128" width="72" alt="mxsm" /><br />mxsm</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/nats-io"><img src="https://github.com/nats-io.png?size=128" width="72" alt="NATS" /><br />NATS</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/nextcloud"><img src="https://github.com/nextcloud.png?size=128" width="72" alt="Nextcloud" /><br />Nextcloud</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/open-feature"><img src="https://github.com/open-feature.png?size=128" width="72" alt="OpenFeature" /><br />OpenFeature</a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/parcel-bundler"><img src="https://github.com/parcel-bundler.png?size=64" width="44" height="44" alt="Parcel" /><br /><sub>Parcel</sub></a></td>
-<td align="center"><a href="https://github.com/PostHog"><img src="https://github.com/PostHog.png?size=64" width="44" height="44" alt="PostHog" /><br /><sub>PostHog</sub></a></td>
-<td align="center"><a href="https://github.com/prometheus"><img src="https://github.com/prometheus.png?size=64" width="44" height="44" alt="Prometheus" /><br /><sub>Prometheus</sub></a></td>
-<td align="center"><a href="https://github.com/raphabot"><img src="https://github.com/raphabot.png?size=64" width="44" height="44" alt="raphabot" /><br /><sub>raphabot</sub></a></td>
-<td align="center"><a href="https://github.com/ReactiveX"><img src="https://github.com/ReactiveX.png?size=64" width="44" height="44" alt="ReactiveX" /><br /><sub>ReactiveX</sub></a></td>
-<td align="center"><a href="https://github.com/socketio"><img src="https://github.com/socketio.png?size=64" width="44" height="44" alt="Socket.IO" /><br /><sub>Socket.IO</sub></a></td>
-<td align="center"><a href="https://github.com/stenciljs"><img src="https://github.com/stenciljs.png?size=64" width="44" height="44" alt="Stencil" /><br /><sub>Stencil</sub></a></td>
-<td align="center"><a href="https://github.com/WordPress"><img src="https://github.com/WordPress.png?size=64" width="44" height="44" alt="WordPress" /><br /><sub>WordPress</sub></a></td>
+<td align="center" width="12.5%"><a href="https://github.com/parcel-bundler"><img src="https://github.com/parcel-bundler.png?size=128" width="72" alt="Parcel" /><br />Parcel</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/PostHog"><img src="https://github.com/PostHog.png?size=128" width="72" alt="PostHog" /><br />PostHog</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/prometheus"><img src="https://github.com/prometheus.png?size=128" width="72" alt="Prometheus" /><br />Prometheus</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/raphabot"><img src="https://github.com/raphabot.png?size=128" width="72" alt="raphabot" /><br />raphabot</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/ReactiveX"><img src="https://github.com/ReactiveX.png?size=128" width="72" alt="ReactiveX" /><br />ReactiveX</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/socketio"><img src="https://github.com/socketio.png?size=128" width="72" alt="Socket.IO" /><br />Socket.IO</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/stenciljs"><img src="https://github.com/stenciljs.png?size=128" width="72" alt="Stencil" /><br />Stencil</a></td>
+<td align="center" width="12.5%"><a href="https://github.com/WordPress"><img src="https://github.com/WordPress.png?size=128" width="72" alt="WordPress" /><br />WordPress</a></td>
 </tr>
 </table>
 
