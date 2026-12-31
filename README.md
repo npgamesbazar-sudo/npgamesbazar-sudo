@@ -6,6 +6,18 @@
   I build tools for safer AI agents, with a focus on permissions, capability security, and open source.
 </p>
 
+## About me
+
+Bishal is a developer from Nepal building Noema OS, an AI-native operating system, and practical tools for safer AI agents. He contributes to open source, audits MCP permissions, and likes systems where AI power is useful but bounded by clear permissions, approvals, and audit logs.
+
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="What I can do: build AI-native OS and developer tools, MCP permission and security audits, open-source contributions and bug fixes, web apps and automation, GitHub Actions CI, and browser automation and testing. Working with JavaScript, TypeScript, Python, Go, Rust, C, C#, HTML, CSS, Node.js, Git, GitHub Actions, Linux, QEMU, and MCP." />
+</p>
+
+**What I can do:** build AI-native OS and developer tools; MCP permission and security audits; open-source contributions and bug fixes; web apps and automation; GitHub Actions CI; browser automation and testing.
+
+**Working with:** JavaScript, TypeScript, Python, Go, Rust, C, C#, HTML, CSS, Node.js, Git, GitHub Actions, Linux, QEMU, and MCP.
+
 ## Featured projects
 
 <table>
