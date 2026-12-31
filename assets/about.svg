@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="What Bishal can do and tech stack he is working with">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060913"/><stop offset=".55" stop-color="#0d1526"/><stop offset="1" stop-color="#16102e"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity=".45"/></filter>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="470" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="470" rx="28" fill="url(#grid)"/>
+<circle cx="110" cy="10" r="140" fill="#0ea5e9" opacity=".25" filter="url(#blur)"/>
+<circle cx="1100" cy="460" r="160" fill="#a855f7" opacity=".28" filter="url(#blur)"/>
+<g filter="url(#shadow)">
+<rect x="56" y="48" width="590" height="374" rx="24" fill="#ffffff" opacity=".03"/>
+<rect x="48" y="40" width="590" height="374" rx="24" fill="#0f172a" fill-opacity=".66" stroke="#38bdf8" stroke-opacity=".32"/>
+<rect x="678" y="48" width="474" height="374" rx="24" fill="#ffffff" opacity=".03"/>
+<rect x="670" y="40" width="474" height="374" rx="24" fill="#0f172a" fill-opacity=".66" stroke="#e879f9" stroke-opacity=".30"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="84" y="92" font-size="15" font-weight="700" letter-spacing="2" fill="#7dd3fc">WHAT I CAN DO</text>
+<g font-size="21" fill="#e2e8f0">
+<text x="84" y="138">Build AI-native OS and developer tools</text>
+<text x="84" y="186">MCP permission and security audits</text>
+<text x="84" y="234">Open-source contributions and bug fixes</text>
+<text x="84" y="282">Web apps and automation</text>
+<text x="84" y="330">GitHub Actions CI</text>
+<text x="84" y="378">Browser automation and testing</text>
+</g>
+<g fill="url(#accent)"><circle cx="66" cy="131" r="5"/><circle cx="66" cy="179" r="5"/><circle cx="66" cy="227" r="5"/><circle cx="66" cy="275" r="5"/><circle cx="66" cy="323" r="5"/><circle cx="66" cy="371" r="5"/></g>
+<text x="706" y="92" font-size="15" font-weight="700" letter-spacing="2" fill="#f5d0fe">WORKING WITH</text>
+<g font-size="18" font-weight="650" text-anchor="middle">
+<rect x="706" y="116" width="128" height="42" rx="21" fill="#38bdf8" fill-opacity=".13" stroke="#38bdf8" stroke-opacity=".4"/><text x="770" y="143" fill="#bae6fd">JavaScript</text>
+<rect x="846" y="116" width="128" height="42" rx="21" fill="#818cf8" fill-opacity=".14" stroke="#818cf8" stroke-opacity=".42"/><text x="910" y="143" fill="#c7d2fe">TypeScript</text>
+<rect x="986" y="116" width="122" height="42" rx="21" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".4"/><text x="1047" y="143" fill="#99f6e4">Python</text>
+<rect x="706" y="172" width="128" height="42" rx="21" fill="#38bdf8" fill-opacity=".13" stroke="#38bdf8" stroke-opacity=".4"/><text x="770" y="199" fill="#bae6fd">Go</text>
+<rect x="846" y="172" width="128" height="42" rx="21" fill="#e879f9" fill-opacity=".11" stroke="#e879f9" stroke-opacity=".38"/><text x="910" y="199" fill="#f5d0fe">Rust</text>
+<rect x="986" y="172" width="122" height="42" rx="21" fill="#facc15" fill-opacity=".11" stroke="#facc15" stroke-opacity=".38"/><text x="1047" y="199" fill="#fef08a">C</text>
+<rect x="706" y="228" width="128" height="42" rx="21" fill="#818cf8" fill-opacity=".14" stroke="#818cf8" stroke-opacity=".42"/><text x="770" y="255" fill="#c7d2fe">C#</text>
+<rect x="846" y="228" width="128" height="42" rx="21" fill="#fb923c" fill-opacity=".12" stroke="#fb923c" stroke-opacity=".4"/><text x="910" y="255" fill="#fed7aa">HTML</text>
+<rect x="986" y="228" width="122" height="42" rx="21" fill="#38bdf8" fill-opacity=".13" stroke="#38bdf8" stroke-opacity=".4"/><text x="1047" y="255" fill="#bae6fd">CSS</text>
+<rect x="706" y="284" width="128" height="42" rx="21" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".4"/><text x="770" y="311" fill="#99f6e4">Node.js</text>
+<rect x="846" y="284" width="128" height="42" rx="21" fill="#facc15" fill-opacity=".11" stroke="#facc15" stroke-opacity=".38"/><text x="910" y="311" fill="#fef08a">Git</text>
+<rect x="986" y="284" width="122" height="42" rx="21" fill="#818cf8" fill-opacity=".14" stroke="#818cf8" stroke-opacity=".42"/><text x="1047" y="311" fill="#c7d2fe">Actions</text>
+<rect x="706" y="340" width="128" height="42" rx="21" fill="#e879f9" fill-opacity=".11" stroke="#e879f9" stroke-opacity=".38"/><text x="770" y="367" fill="#f5d0fe">Linux</text>
+<rect x="846" y="340" width="128" height="42" rx="21" fill="#38bdf8" fill-opacity=".13" stroke="#38bdf8" stroke-opacity=".4"/><text x="910" y="367" fill="#bae6fd">QEMU</text>
+<rect x="986" y="340" width="122" height="42" rx="21" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".4"/><text x="1047" y="367" fill="#99f6e4">MCP</text>
+</g>
+<text x="907" y="406" text-anchor="middle" font-size="15" fill="#94a3b8">GitHub Actions included above as Actions</text>
+</g>
+<rect x="1" y="1" width="1198" height="468" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</svg>
