@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Focus: AI agent permissions, capability security, MCP security, developer tools, open source">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#171233"/></linearGradient></defs>
+<rect width="1200" height="96" rx="22" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".12"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="650">
+<rect x="28" y="24" width="252" height="48" rx="24" fill="#38bdf8" fill-opacity=".13" stroke="#38bdf8" stroke-opacity=".4"/><text x="154" y="55" text-anchor="middle" fill="#bae6fd">AI agent permissions</text>
+<rect x="296" y="24" width="238" height="48" rx="24" fill="#818cf8" fill-opacity=".14" stroke="#818cf8" stroke-opacity=".42"/><text x="415" y="55" text-anchor="middle" fill="#c7d2fe">Capability security</text>
+<rect x="550" y="24" width="176" height="48" rx="24" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".4"/><text x="638" y="55" text-anchor="middle" fill="#99f6e4">MCP security</text>
+<rect x="742" y="24" width="212" height="48" rx="24" fill="#e879f9" fill-opacity=".11" stroke="#e879f9" stroke-opacity=".38"/><text x="848" y="55" text-anchor="middle" fill="#f5d0fe">Developer tools</text>
+<rect x="970" y="24" width="202" height="48" rx="24" fill="#facc15" fill-opacity=".11" stroke="#facc15" stroke-opacity=".38"/><text x="1071" y="55" text-anchor="middle" fill="#fef08a">Open source</text>
+</g>
+</svg>
