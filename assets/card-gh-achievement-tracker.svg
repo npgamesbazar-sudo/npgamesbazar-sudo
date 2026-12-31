@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="210" viewBox="0 0 590 210" role="img" aria-label="gh-achievement-tracker">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#3b2f0b"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#facc15"/><stop offset="1" stop-color="#fb923c"/></linearGradient><filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter></defs>
+<rect width="590" height="210" rx="22" fill="url(#bg)"/><circle cx="520" cy="10" r="105" fill="#f59e0b" opacity=".32" filter="url(#b)"/>
+<rect x="14" y="16" width="562" height="178" rx="18" fill="#ffffff" opacity=".035"/><rect x="8" y="8" width="562" height="178" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".15"/>
+<polygon points="66,34 94,50 66,66 38,50" fill="url(#a)"/><polygon points="38,50 66,66 66,98 38,82" fill="#b45309"/><polygon points="94,50 66,66 66,98 94,82" fill="#92400e"/>
+<text x="118" y="70" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="800" fill="#f8fafc">gh-achievement-tracker</text>
+<text x="40" y="128" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" fill="#cbd5e1">Track GitHub achievements and progress</text>
+<text x="40" y="154" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" fill="#cbd5e1">from your profile.</text>
+<text x="40" y="186" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#fde68a">VIEW REPOSITORY  -&gt;</text>
+</svg>
