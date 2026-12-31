@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Open source contributions as of 31 December 2026: 90 merged pull requests, 99 open pull requests, 38 to silver Pull Shark at 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060913"/><stop offset=".55" stop-color="#0d1526"/><stop offset="1" stop-color="#16102e"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity=".45"/></filter>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="28" fill="url(#grid)"/>
+<circle cx="120" cy="20" r="140" fill="#0ea5e9" opacity=".26" filter="url(#blur)"/>
+<circle cx="1080" cy="320" r="160" fill="#a855f7" opacity=".30" filter="url(#blur)"/>
+<text x="48" y="58" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#7dd3fc">AS OF 31 DECEMBER 2026</text>
+<g filter="url(#shadow)" font-family="Inter,Segoe UI,Arial,sans-serif">
+<rect x="56" y="92" width="340" height="150" rx="22" fill="#ffffff" opacity=".03"/>
+<rect x="48" y="84" width="340" height="150" rx="22" fill="#0f172a" fill-opacity=".66" stroke="#38bdf8" stroke-opacity=".35"/>
+<text x="218" y="158" text-anchor="middle" font-size="64" font-weight="800" fill="#f8fafc">90</text>
+<text x="218" y="196" text-anchor="middle" font-size="20" font-weight="650" fill="#bae6fd">merged pull requests</text>
+<rect x="436" y="92" width="340" height="150" rx="22" fill="#ffffff" opacity=".03"/>
+<rect x="428" y="84" width="340" height="150" rx="22" fill="#0f172a" fill-opacity=".66" stroke="#2dd4bf" stroke-opacity=".35"/>
+<text x="598" y="158" text-anchor="middle" font-size="64" font-weight="800" fill="#f8fafc">99</text>
+<text x="598" y="196" text-anchor="middle" font-size="20" font-weight="650" fill="#99f6e4">open pull requests</text>
+<rect x="816" y="92" width="340" height="150" rx="22" fill="#ffffff" opacity=".03"/>
+<rect x="808" y="84" width="340" height="150" rx="22" fill="#0f172a" fill-opacity=".66" stroke="#e879f9" stroke-opacity=".35"/>
+<text x="978" y="158" text-anchor="middle" font-size="64" font-weight="800" fill="#f8fafc">38</text>
+<text x="978" y="196" text-anchor="middle" font-size="20" font-weight="650" fill="#f5d0fe">to silver Pull Shark (128)</text>
+</g>
+<rect x="48" y="262" width="1104" height="5" rx="2.5" fill="url(#accent)" opacity=".85"/>
+<text x="600" y="302" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" fill="#cbd5e1">SafeAI  /  Uno Platform  /  Prebid  /  Kilo  /  GoFr  /  AsyncAPI  /  CNCF projects</text>
+<rect x="1" y="1" width="1198" height="328" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</svg>
