@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Bishal Baniya - Building Noema OS and safer AI agent tools">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060913"/><stop offset=".55" stop-color="#0d1526"/><stop offset="1" stop-color="#16102e"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+<linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#172554"/></linearGradient>
+<linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#3b0764"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="42"/></filter>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity=".45"/></filter>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="380" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="380" rx="28" fill="url(#grid)"/>
+<circle cx="170" cy="40" r="150" fill="#0ea5e9" opacity=".28" filter="url(#blur)"/>
+<circle cx="1040" cy="350" r="170" fill="#a855f7" opacity=".30" filter="url(#blur)"/>
+<circle cx="760" cy="30" r="110" fill="#2dd4bf" opacity=".16" filter="url(#blur)"/>
+<g filter="url(#shadow)">
+<rect x="76" y="72" width="700" height="252" rx="26" fill="#ffffff" opacity=".035"/>
+<rect x="62" y="58" width="700" height="252" rx="26" fill="#ffffff" opacity=".055"/>
+<rect x="48" y="44" width="700" height="252" rx="26" fill="#0f172a" fill-opacity=".62" stroke="#ffffff" stroke-opacity=".16"/>
+</g>
+<rect x="84" y="76" width="196" height="30" rx="15" fill="#38bdf8" fill-opacity=".13" stroke="#38bdf8" stroke-opacity=".35"/>
+<text x="182" y="96" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#7dd3fc">AI AGENT SECURITY</text>
+<text x="82" y="166" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="800" fill="#f8fafc">Bishal Baniya</text>
+<rect x="85" y="186" width="180" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="84" y="228" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="600" fill="#e2e8f0">Building Noema OS and safer AI agent tools</text>
+<text x="84" y="264" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" fill="#94a3b8">MCP permissions  /  capability security  /  open source</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6s" repeatCount="indefinite"/>
+<ellipse cx="960" cy="302" rx="150" ry="24" fill="#000000" opacity=".35" filter="url(#blur)"/>
+<polygon points="960,74 1062,132 960,190 858,132" fill="url(#cubeTop)" fill-opacity=".92"/>
+<polygon points="858,132 960,190 960,302 858,244" fill="url(#cubeLeft)" fill-opacity=".92"/>
+<polygon points="1062,132 960,190 960,302 1062,244" fill="url(#cubeRight)" fill-opacity=".92"/>
+<polyline points="858,132 960,190 1062,132" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+<line x1="960" y1="190" x2="960" y2="302" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/>
+<circle cx="960" cy="190" r="17" fill="#0f172a" stroke="#7dd3fc" stroke-width="3"/>
+<circle cx="960" cy="190" r="6" fill="#e0f2fe"/>
+</g>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".75">
+<ellipse cx="960" cy="196" rx="176" ry="52" transform="rotate(-14 960 196)" stroke-dasharray="7 10">
+<animate attributeName="stroke-dashoffset" values="0;-170" dur="14s" repeatCount="indefinite"/>
+</ellipse>
+</g>
+<circle cx="812" cy="110" r="5" fill="#38bdf8"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="1108" cy="92" r="4" fill="#e879f9"><animate attributeName="opacity" values="1;.3;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="1086" cy="292" r="5" fill="#2dd4bf"><animate attributeName="opacity" values=".3;1;.3" dur="3.6s" repeatCount="indefinite"/></circle>
+<rect x="1" y="1" width="1198" height="378" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</svg>
